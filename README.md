@@ -11,7 +11,7 @@ El programa que me decidí por realizar es un cajero automático de nombre ficti
 ## Video demostrativo:
 Aqui hay un video donde muestro y explico a grandes rasgos que hice y por que lo hice bajo estos metodos, agradezco la atencion y adjunto el enlace en la parte posterior:
 
-[Video explicacion](https://youtu.be/5nkDoMkaKVM?si=x3vshzCCzZL_Yk16)
+[Video explicacion](https://youtu.be/MOAqub8TT4E?si=keI6SbF9ssFrpbtj)
 
 *Declaro que he utilizado herramientas de IA para estructurar de mejor manera el anidado de mis ciclos, tenia errores en los bucles los cuales no me permitian plasmar la ruta del programa como deberia, al terminar una operacion sacaba al ultimo while y pedia la contraseña de nuevo, ahi fue donde me apoye para preguntar como deberia adelantar o atrasar el anidado de mis bucles para que funcionara como queria, ademas de que le explique mi logica para dividir las denominaciones de los billetes y que me dijera como podia decirselo a python. Todo el contenido ha sido verificado y adaptado por mi cuenta. Adjunto los prompts
 utilizados como evidencia:*
